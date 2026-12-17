@@ -22,9 +22,14 @@ flowchart LR
 
 ## Evidências de Execução na AWS
 
-- Configuração de Trigger S3 -> Lambda: `processaArquivosS3.png`
-- Upload no bucket de entrada: `uploadstatus.png`
-- Logs registrados no Amazon CloudWatch: `cloudwatch.png`
+### 1. Configuração de Trigger (Amazon S3 ➔ AWS Lambda)
+![Configuração de Trigger S3 no AWS Lambda](processaArquivosS3.png)
+
+### 2. Upload de Arquivo no Bucket S3
+![Upload de arquivo no bucket Amazon S3](uploadstatus.png)
+
+### 3. Logs de Execução no Amazon CloudWatch
+![Logs registrados no Amazon CloudWatch](cloudwatch.png)
 
 ## Como Rodar os Testes Localmente
 
